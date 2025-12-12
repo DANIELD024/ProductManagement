@@ -1,0 +1,16 @@
+    {% block content %}  
+    <body>
+       
+        
+    
+      <form method="POST">
+        {% csrf_token %}
+        <h1>did you want delete {{object.name}} ?</h1>
+        <input type="submit">
+
+      </form>
+        
+        
+    </body>
+</html>
+ {% endblock  %}

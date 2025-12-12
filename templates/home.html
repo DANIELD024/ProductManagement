@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <!-- PAGE TITLE -->
+    <h1 class="text-center text-primary mb-7">Ecommerce</h1>
+
+    <!-- ROW FOR CARDS -->
+    <div class="row justify-content-center ">
+    
+
+        <!-- MENU CARD -->
+        
+        <div class="mx-auto w-50">
+            <div class="card shadow" style="border-radius: 15px;">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Shopify</h5>
+                
+                    
+                <!-- DROPDOWN LOGIN FORM ADDED -->
+                <form method= 'POST' class="dropdown-menu p-4 border mt-3" style="display:block; position:relative; width:100%;" autocomplete="off">
+                    {% csrf_token %}
+                  <div class="mb-3">
+                    <label for="Username" class="form-label">Username</label>
+                    <input type="text" class="form-control" name="username" placeholder="Username" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="exampleDropdownFormPassword2" class="form-label">Password</label>
+                    <input type="password" class="form-control" name="password"  placeholder="Password" required>
+                  </div>
+
+                  
+                  <div class="mb-3">
+                  <button type="submit" class="btn btn-primary w-100">Sign in</button>
+                  <div class="mb-3">
+                    <div class="mb-3 w-100 mt-2">
+                   <button type="Register" class="btn btn-primary w-100">Register</button>
+                
+                </form>
+                
+                </div>
+</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
